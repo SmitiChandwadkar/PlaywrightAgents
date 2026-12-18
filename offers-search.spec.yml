@@ -1,0 +1,31 @@
+- generic [ref=e3] [box=-15,0,1280,349]:
+  - banner [ref=e4] [box=0,0,1280,95]:
+    - generic [ref=e5] [box=160,30,960,35]:
+      - generic [ref=e6] [box=192,30,167,35]: GREENKART
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e8] [cursor=pointer] [box=415,30,642,24]:
+        - /url: /hyd-qa-summit
+  - generic [ref=e13] [box=161,114,928,165]:
+    - generic [ref=e15] [box=161,114,464,75]:
+      - generic [ref=e16] [box=161,114,464,33]:
+        - generic [ref=e17] [box=161,115,72,24]: "Page size:"
+        - combobox "Page size:" [ref=e18] [box=238,114,44,27]
+      - generic [ref=e19] [box=161,147,464,42]:
+        - generic [ref=e20] [box=161,151,53,24]: "Search:"
+        - searchbox "Search:" [active] [ref=e21] [box=224,147,182,32]: xyz-not-a-product
+    - 'table "Sorted by name: descending order" [ref=e106] [box=176,189,898,90]':
+      - alert [ref=e38] [box=177,235,1,1]: "Sorted by name: descending order"
+      - rowgroup [ref=e39] [box=176,189,897,44]:
+        - 'row "Veg/fruit name: activate to sort column ascending Price: activate to sort column ascending Discount price: activate to sort column ascending" [ref=e107] [box=176,189,897,44]'
+      - rowgroup [ref=e45] [box=176,235,897,44]:
+        - row "No data" [ref=e199] [box=176,235,897,44]
+  - generic [ref=e66] [box=0,311,1250,38]:
+    - generic [ref=e67] [box=454,318,93,24]: Delivery Date
+    - generic [ref=e69] [box=566,311,250,38]:
+      - generic [ref=e70] [box=567,312,186,36]:
+        - spinbutton "--" [ref=e71] [box=610,312,20,36]: "12"
+        - generic [ref=e72] [box=630,317,15,26]: /
+        - spinbutton "--" [ref=e73] [box=644,312,20,36]: "18"
+        - generic [ref=e74] [box=664,317,15,26]: /
+        - spinbutton "----" [ref=e75] [box=679,312,38,36]: "2026"
+      - button [ref=e76] [cursor=pointer] [box=754,312,31,36]
+      - button [ref=e80] [cursor=pointer] [box=785,312,31,36]
